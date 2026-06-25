@@ -1,4 +1,12 @@
-## Hi there 👋
+Telefonica CDCO
+
+![Telefonica Logo](https://github.com/Telefonica/.github/raw/main/profile/logo_telefonica_azul.png)
+
+Links of interest: 
+
+* [Confluence site](https://confluence.tid.es/display/CTO/CDCO)
+* [EPG services doc](https://epg-docs.hi.inet/)
+* [Jira](https://jira.tid.es)
 
 <!--
 **mimsisoft/mimsisoft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
